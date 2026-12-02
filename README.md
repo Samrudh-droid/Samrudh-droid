@@ -44,7 +44,7 @@
 |---------|-------------|--------|
 | **RescueLoop AI** | Post-purchase order recovery agent (PS-04) | Finished |
 | **Productivity App** | Daily to-do, habit tracker, weekly/monthly reports | Finished |
-| **VVCE-EventHub** | Register for Upcoming hackathons , workshops etc  | 🛠️ In progress |
+| **VVCE-EventHub** | Register for Upcoming hackathons , workshops etc  | In progress |
 
 > 📌 Add repo links here once they're pushed: `[RescueLoop AI](https://github.com/Samrudh-droid/REPO_NAME)`
 
