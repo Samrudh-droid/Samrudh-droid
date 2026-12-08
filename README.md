@@ -44,9 +44,12 @@
 |---------|-------------|--------|
 | **RescueLoop AI** | Post-purchase order recovery agent (PS-04) | Finished |
 | **Productivity App** | Daily to-do, habit tracker, weekly/monthly reports | Finished |
-| **VVCE-EventHub** | Register for Upcoming hackathons , workshops etc  | In progress |
+| **Secure-Smart-Hotel-Network** | Computer Networks , VLAN , ac1 , IOT | Finished |
+| **VVCE-EventHub** | Register for Upcoming hackathons , workshops etc  | In Progress |
 
-> 📌 Add repo links here once they're pushed: `[RescueLoop AI](https://github.com/Samrudh-droid/REPO_NAME)`
+> 📌 https://github.com/Sathvik18M/RESCUELOOP-AI
+> 📌 https://github.com/Samrudh-droid/Daily-tracker
+> 📌 https://github.com/Samrudh-droid/Secure-Smart-Hotel-Network
 
 ---
 
